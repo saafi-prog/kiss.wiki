@@ -6,25 +6,25 @@ Application SaaS (Software as a Service) qui est proposé par abonnement.
 
 ## Benchmark (étude comparative), étude de la concurrence
 Messages important à mettre en avant: 
--S'intéresser à l'existant
--D'essayer de faire mieux, plus performant, moins cher, plus accessible, de proposer des  fonctionnalités absente des concurrent
--Donner des idées de fonctionnalités, de charte graphique
--Existant = source d'inspiration pour le chef d'œuvre.
--S'informer, synthétiser, conclusion, représentation ( sous forme de tableau ou graphique etc...)
+* S'intéresser à l'existant
+* D'essayer de faire mieux, plus performant, moins cher, plus accessible, de proposer des  fonctionnalités absente des concurrent
+* Donner des idées de fonctionnalités, de charte graphique
+* Existant = source d'inspiration pour le chef d'œuvre.
+* S'informer, synthétiser, conclusion, représentation ( sous forme de tableau ou graphique etc...)
 
 ## Public, type d'utilisateur, personne
--Visiteur/internaute/Anonyme: identifier les utilisateurs qui ne sont pas authentifiées.
--Comptable: qu'i soit interne ou externe, qu'il soit le chef d 'entreprise d'entreprise lui même.
--Client: c'est celui qui paye, qui s 'abonne à la plateforme.
--L'administrateur: celui qui administre la plateforme(gérer les comptes utilisateurs, modifier les tarifs,...)
+* Visiteur/internaute/Anonyme: identifier les utilisateurs qui ne sont pas authentifiées.
+* Comptable: qu'i soit interne ou externe, qu'il soit le chef d 'entreprise d'entreprise lui même.
+* Client: c'est celui qui paye, qui s 'abonne à la plateforme.
+* L'administrateur: celui qui administre la plateforme(gérer les comptes utilisateurs, modifier les tarifs,...)
 
 ## Principales Fonctionnalités
--Créer un compte: seulement les clients (entrepreneurs)
--S'authentifier: les clients et les comptables
--Consulter les offres d 'emploi
--Consulter les informations sur l'entreprise: visiteurs
--Consulter les informations sur les tarifs (Pricing): visiteurs
--Créer un compte administrateur: il faut être administrateur  pour créer un compte administrateur.
+* Créer un compte: seulement les clients (entrepreneurs)
+* S'authentifier: les clients et les comptables
+* Consulter les offres d 'emploi
+* Consulter les informations sur l'entreprise: visiteurs
+* Consulter les informations sur les tarifs (Pricing): visiteurs
+* Créer un compte administrateur: il faut être administrateur  pour créer un compte administrateur.
 
 ## Cas d'utilisation:
 Diagramme UML à produire.( graphique visuel)
